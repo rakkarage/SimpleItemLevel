@@ -1,4 +1,4 @@
-## Interface: 120001
+## Interface: 120000
 ## Title: Gear
 ## Notes: Shows average item level on player tooltips.
 ## Category: User Interface
